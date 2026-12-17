@@ -1,10 +1,13 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.survivalmon.game",
       "sha256_cert_fingerprints": [
+        "BA:D4:E1:77:28:5F:05:08:E5:0E:B6:B9:B4:C3:67:26:33:C8:0E:0E:67:65:A8:6E:53:A4:88:EC:FB:8E:B5:D7",
         "9E:3F:82:B1:75:92:94:E1:C2:AB:74:FE:71:4F:7F:B6:92:64:A2:2D:72:6B:11:6E:52:4B:38:2D:D9:DE:D9:40"
       ]
     }
